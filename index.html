@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Yago Guilherme | Tecnologia, desenvolvimento e exploração de novas possibilidades.">
+
+    <title>Yago Guilherme | Developer Portfolio</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="nav">
+        <div class="nav__container">
+
+            <a href="#inicio" class="nav__logo">
+                <span class="nav__logo-icon">⬡</span>
+                YAGO<span class="nav__logo-highlight">.DEV</span>
+            </a>
+
+            <nav class="nav__menu" aria-label="Navegação principal">
+                <ul class="nav__list">
+                    <li><a href="#inicio" class="nav__link nav__link--active">Início</a></li>
+                    <li><a href="#sobre" class="nav__link">Sobre</a></li>
+                    <li><a href="#projetos" class="nav__link">Projetos</a></li>
+                    <li><a href="#stacks" class="nav__link">Stacks</a></li>
+                    <li><a href="#jornada" class="nav__link">Jornada</a></li>
+                    <li><a href="#contato" class="nav__link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <a href="#contato" class="nav__cta">
+                VAMOS CONVERSAR <span>↗️</span>
+            </a>
+
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+
+        <!-- Container principal do Hero -->
+        <div class="container hero__container">
+
+            <!-- CONTEÚDO PRINCIPAL DO HERO -->
+            <div class="hero__content">
+
+                <!-- IDENTIFICAÇÃO DO HERO -->
+                <div class="hero__tags">
+
+                    <span class="hero__tag">TECHNOLOGY</span>
+                    <span class="hero__tag">LOGIC</span>
+                    <span class="hero__tag">EXPLORATION</span>
+
+                </div>
+
+                <!-- TÍTULO PRINCIPAL -->
+                <h1 class="hero__title">
+                    MOVENDO AS
+                    <span class="hero__title--highlight">
+                        ENGRENAGENS
+                    </span>
+                    DO SISTEMA.
+                </h1>
+
+                <!-- FRASE DE IMPACTO -->
+                <p class="hero__phrase">
+                    A vida evolui quando estamos em movimento.
+                </p>
+
+                <!-- DESCRIÇÃO -->
+                <p class="hero__description">
+                    Entre padrões, conexões e movimentos, exploro
+                    a lógica por trás dos sistemas e transformo
+                    ideias em soluções tecnológicas. Minha curiosidade
+                    é o ponto de partida; construir é o que coloca
+                    tudo em movimento.
+                </p>
+
+                <!-- BOTÕES DE AÇÃO -->
+                <div class="hero__actions">
+
+                    <!-- Acesso aos projetos -->
+                    <a href="#projetos" class="btn btn--primary">
+                        EXPLORAR PROJETOS
+                        <span>↗</span>
+                    </a>
+
+                    <!-- Acesso ao contato -->
+                    <a href="#contato" class="btn btn--secondary">
+                        ENTRAR EM CONTATO
+                    </a>
+
+                    <!-- Abrir currículo em uma nova aba -->
+                    <a href="/src/assets/curriculo.pdf"
+                       class="btn btn--outline"
+                          target="_blank"
+                      rel="noopener noreferrer">
+
+                       VISUALIZAR CURRÍCULO
+                       <span>↗</span>
+
+                    </a> 
+
+                </div>
+
+            </div>
+            <!-- FIM DO CONTEÚDO PRINCIPAL -->
+
+            <!-- VISUAL 3D: QUANTUM CORE -->
+            <div class="hero__visual">
+
+                <div class="hero__3d-container">
+
+                    <!-- Canvas onde o Three.js renderizará o objeto 3D -->
+                    <canvas
+                        id="quantum-canvas"
+                        class="hero__canvas"
+                        aria-label="Objeto holográfico tridimensional interativo">
+                    </canvas>
+
+                    <!-- Informações do objeto 3D -->
+                    <div class="hero__visual-info">
+
+                        <span class="hero__visual-label">
+                            QUANTUM CORE
+                        </span>
+
+                        <span class="hero__visual-status">
+                            SYSTEM READY
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- FIM DO VISUAL 3D -->
+
+        </div>
+
+    </section>
+    <!-- FIM DA HERO SECTION -->
+
+    <!-- Script principal do Quantum Core -->
+    <script type="module" src="src/js/quantum-core.js"></script>
+
+</body>
+</html>

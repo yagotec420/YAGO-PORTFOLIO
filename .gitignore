@@ -1,0 +1,12 @@
+# Dependências do projeto
+node_modules/
+
+# Arquivos gerados pelo sistema
+dist/
+
+# Arquivos locais
+.env
+.env.local
+
+# Currículo pessoal
+src/assets/curriculo.pdf
