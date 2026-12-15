@@ -1,5 +1,7 @@
 # YAGO.DEV — Portfólio Pessoal
 
+🌐 **Acesse o portfólio:** [YAGO.DEV](https://yago-dev-vert.vercel.app/)
+
 Este repositório marca o início da construção do meu portfólio pessoal.
 
 Mais do que apresentar projetos e conhecimentos, este espaço será utilizado para colocar em prática o que venho aprendendo em desenvolvimento web, documentando minha evolução por meio de implementações, experimentos e novas funcionalidades.
