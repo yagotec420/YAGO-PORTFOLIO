@@ -53,35 +53,46 @@ body {
    03. NAVBAR
 ======================================== */
 
+
+/* Barra externa da navegação */
 .nav {
     width: 100%;
-    height: 80px;
-
-    background: rgba(7, 11, 20, 0.85);
-    border-bottom: 1px solid rgba(56, 189, 248, 0.12);
-
-    display: flex;
-    align-items: center;
+    height: auto;
+    padding: 16px 0;
 
     position: sticky;
     top: 0;
     z-index: 1000;
 
-    backdrop-filter: blur(16px);
+    background: transparent;
+    border: none;
 }
 
-/* Container interno da navegação */
+/* Cápsula de vidro */
 .nav__container {
-    width: min(1200px, 90%);
+    width: min(1600px, 96%);
     margin: 0 auto;
+    padding: 15px 28px;
 
     display: flex;
     align-items: center;
     justify-content: space-between;
+
+    background: rgba(13, 20, 34, 0.65);
+    border: 1px solid rgba(56, 189, 248, 0.18);
+    border-radius: 50px;
+
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.2),
+        inset 0 0 20px rgba(56, 189, 248, 0.025);
 }
 
-/* Logo */
+/* Identidade do portfólio */
 .nav__logo {
+    flex-shrink: 0;
+
     color: var(--color-text);
     text-decoration: none;
 
@@ -99,54 +110,54 @@ body {
     color: var(--color-primary);
 }
 
-/* Links da navegação */
+/* Área de navegação */
+.nav__menu {
+    margin-left: auto;
+}
+
+/* Organização dos links */
 .nav__list {
     display: flex;
     align-items: center;
-    gap: 32px;
+    gap: 8px;
 
     list-style: none;
 }
 
+/* Links individuais */
 .nav__link {
+    display: block;
+    padding: 9px 13px;
+
     color: var(--color-text-muted);
     text-decoration: none;
 
     font-size: 0.85rem;
     font-weight: 500;
 
-    transition: color 0.3s ease;
-}
-
-/* Efeito ao passar o mouse */
-.nav__link:hover,
-.nav__link--active {
-    color: var(--color-primary);
-}
-
-/* Botão de contato da Navbar */
-.nav__cta {
-    padding: 11px 18px;
-
-    border: 1px solid var(--color-primary);
-    border-radius: 4px;
-
-    color: var(--color-primary);
-    text-decoration: none;
-
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.5px;
+    border: 1px solid transparent;
+    border-radius: 30px;
 
     transition: all 0.3s ease;
 }
 
-/* Efeito do botão */
-.nav__cta:hover {
-    background: var(--color-primary);
-    color: var(--color-bg);
-    box-shadow: 0 0 20px var(--color-glow);
+/* Efeito ao passar o mouse */
+.nav__link:hover {
+    color: var(--color-primary);
+    background: rgba(56, 189, 248, 0.06);
 }
+
+/* Seção atualmente selecionada */
+.nav__link--active {
+    color: var(--color-primary);
+    background: rgba(56, 189, 248, 0.10);
+    border-color: rgba(56, 189, 248, 0.25);
+
+    box-shadow:
+        0 0 15px rgba(56, 189, 248, 0.08),
+        inset 0 0 10px rgba(56, 189, 248, 0.04);
+}
+
 
 
 /* ========================================
@@ -250,6 +261,12 @@ body {
 /* Largura padrão dos conteúdos do site */
 .container {
     width: min(1200px, 90%);
+    margin-inline: auto;
+}
+
+/* Container exclusivo do Hero */
+.hero__container {
+    width: min(1600px, 96%);
     margin-inline: auto;
 }
 
@@ -539,7 +556,7 @@ body {
 /* Painel principal do Quantum Core */
 .hero__3d-container {
     width: 100%;
-    max-width: 520px;
+    max-width: 650px;
     height: 460px;
 
     position: relative;
@@ -611,3 +628,11 @@ body {
     background-size: 35px 35px;
     pointer-events: none;
 }
+
+
+/* Posicionamento do menu à direita */
+.nav__menu {
+    margin-left: auto;
+    margin-right: 0;
+}
+
